@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.production.local
+.DS_Store
+*.local
+coverage/
+data/update-report.json
+data/update-report.md
+data/changelog-temp.json
+*.log
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

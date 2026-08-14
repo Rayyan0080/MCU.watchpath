@@ -1,0 +1,41 @@
+{
+  "name": "marvel-connected-universe-graph",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Interactive Marvel movie and television knowledge graph with recursive watch paths",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "validate": "npx tsx scripts/validation/validate.ts",
+    "update": "npx tsx scripts/update/update.ts",
+    "lint": "oxlint"
+  },
+  "dependencies": {
+    "framer-motion": "^13.1.0",
+    "fuse.js": "^7.5.0",
+    "lucide-react": "^1.31.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router-dom": "^7.18.2",
+    "reactflow": "^11.11.4",
+    "zustand": "^5.0.15"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/react": "^16.3.2",
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.4",
+    "jsdom": "^30.0.1",
+    "oxlint": "^1.75.0",
+    "tsx": "^4.19.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.0",
+    "vitest": "^4.1.10"
+  }
+}
